@@ -1,1 +1,0 @@
-# diabetic-diet-advisory-system
