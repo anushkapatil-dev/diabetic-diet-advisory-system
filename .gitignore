@@ -1,0 +1,17 @@
+# Secrets - never commit these
+.streamlit/secrets.toml
+.env
+
+# Generated at runtime
+patient_history.db
+diet_report.pdf
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
